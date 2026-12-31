@@ -16,7 +16,7 @@ workspace = true
 
 [dependencies]
 supervisor-machines = { workspace = true }
-magnus = { version = "0.9.3", default-features = false, features = ["io"] }
+magnus = { version = "0.10", default-features = false, features = ["io", "typed_data"] }
 matryona-machines = { workspace = true, features = ["ruby"] }
 # Nothing here calls rb-sys directly: this is the compiled fallback that
 # implements the stable API for a Ruby rb-sys has no pre-generated bindings
