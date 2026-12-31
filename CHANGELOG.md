@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.1](https://github.com/seuros/supervisor_machines/compare/supervisor_machines/v0.4.0...supervisor_machines/v0.4.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** raise the chrono_machines floor to 0.13.3 and the deadline_machines floor to 0.2.3 ([a5d48f0](https://github.com/seuros/supervisor_machines/commit/a5d48f0d2fc8f2612799d30b7869d496df266ec4))
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([d517926](https://github.com/seuros/supervisor_machines/commit/d51792649cd8be2b9833b10b2b876841e7332255))
+
 ## [0.4.0](https://github.com/seuros/supervisor_machines/compare/supervisor_machines/v0.3.2...supervisor_machines/v0.4.0) (2026-11-16)
 
 
