@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.1](https://github.com/seuros/supervisor_machines/compare/supervisor-machines-v0.7.0...supervisor-machines-v0.7.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([d517926](https://github.com/seuros/supervisor_machines/commit/d51792649cd8be2b9833b10b2b876841e7332255))
+
 ## [0.7.0](https://github.com/seuros/supervisor_machines/compare/supervisor-machines-v0.6.0...supervisor-machines-v0.7.0) (2026-11-16)
 
 
